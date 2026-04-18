@@ -506,7 +506,9 @@ function App() {
         {/* ─── HERO SECTION ─── */}
         <section className="hero-section">
           <div className="hero-copy reveal-up">
-            <h1 className='text-base'>Get Hyped. Get Noticed. Get Results.</h1>
+            <h1 className='hero-title text-base'>
+              Get Hyped. Get <br />Noticed. Get Results.
+            </h1>
             <p>
               Klaar met gokken op content
               <br />
